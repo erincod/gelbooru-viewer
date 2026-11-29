@@ -12,6 +12,9 @@ Unofficial and not affiliated with Gelbooru.
 - Adjustable grid size, with images resized and cached on disk so repeat views load instantly
 - Download original files
 - multi tag search
+- click the trophy icon to see similar images
+- many themes
+- save search and view top 10 recent searches
 - completely free to use
 
 ## Setup
@@ -23,3 +26,9 @@ Unofficial and not affiliated with Gelbooru.
 6. Click **Settings** in the viewer and enter your Gelbooru API key in the first colum, the rest will auto fill. then click save
 8. enjoyyy :)
 if anything breaks or doesnt work try deleting the readme and the .gitignore from the folder
+also if the image loading is slow try using a vpn, if that doesnt work too the gelbooru site might be under high traffic or the site is rate limiting your id
+
+
+<img width="1917" height="977" alt="image" src="https://github.com/user-attachments/assets/091ca7e7-18c9-44dc-bc7f-4db743972246" />
+how the end result should be
+
