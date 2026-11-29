@@ -19,4 +19,6 @@ Unofficial and not affiliated with Gelbooru.
 2. Optional, makes images load like 2x faster (uses compressed versions of the imagages ig) : `py -m pip install pillow`
 3. Put `server.py` and `gelbooru-viewer.html` in the same folder and run the server.py file and a cmd window will pop up, dont close the cmd window. paste http://localhost:8000 in your browser
 4. again make sure the .py is running in the background
-5. enjoyyy :)
+5. make a gelbooru account and go to https://gelbooru.com/index.php?page=account&s=options and scroll all the way down and you will find the API Access Credentials, copy it whole
+6. Click **Settings** in the viewer and enter your Gelbooru API key in the first colum, the rest will auto fill. then click save
+8. enjoyyy :)
