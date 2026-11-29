@@ -1,3 +1,6 @@
+<img width="1917" height="977" alt="image" src="https://github.com/user-attachments/assets/091ca7e7-18c9-44dc-bc7f-4db743972246" />
+
+
 # Gelbooru Viewer
 
 A fast, local viewer for [Gelbooru](https://gelbooru.com). Runs on your own computer and keeps your favorites and settings in your browser.
@@ -29,8 +32,6 @@ if anything breaks or doesnt work try deleting the readme and the .gitignore fro
 also if the image loading is slow try using a vpn, if that doesnt work too the gelbooru site might be under high traffic or the site is rate limiting your id
 
 
-<img width="1917" height="977" alt="image" src="https://github.com/user-attachments/assets/091ca7e7-18c9-44dc-bc7f-4db743972246" />
-how the end result should be
 
 shout out to jerrald and big A for giving me the idea to make this
 i also have a r34 viewer with the same features but since there are sites like r34 react/ kurozenzen or something like that i figured its not needed
