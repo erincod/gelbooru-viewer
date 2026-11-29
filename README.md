@@ -22,3 +22,4 @@ Unofficial and not affiliated with Gelbooru.
 5. make a gelbooru account and go to https://gelbooru.com/index.php?page=account&s=options and scroll all the way down and you will find the API Access Credentials, copy it whole
 6. Click **Settings** in the viewer and enter your Gelbooru API key in the first colum, the rest will auto fill. then click save
 8. enjoyyy :)
+if anything breaks or doesnt work try deleting the readme and the .gitignore from the folder
