@@ -32,5 +32,5 @@ also if the image loading is slow try using a vpn, if that doesnt work too the g
 <img width="1917" height="977" alt="image" src="https://github.com/user-attachments/assets/091ca7e7-18c9-44dc-bc7f-4db743972246" />
 how the end result should be
 
-shout out to jerrald and big S for giving me the idea to make this
+shout out to jerrald and big A for giving me the idea to make this
 i also have a r34 viewer with the same features but since there are sites like r34 react/ kurozenzen or something like that i figured its not needed
